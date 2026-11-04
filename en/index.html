@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ist Hörverstehen wir(KI)lich so schwer? — The manual's apps</title>
+<style>
+  :root{
+    --bg: #f7f5ef;
+    --panel-bg: #ffffff;
+    --text: #262626;
+    --text-dim: #5b5b54;
+    --border: #c7c2b3;
+    --accent: #9c5b16;
+    --link: #1f6f8b;
+    --green-ok: #3f9e64;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    min-height:100vh; background:var(--bg); color:var(--text);
+    font-family:"Verdana","Arial","Helvetica Neue",Arial,sans-serif;
+    font-size:17px; line-height:1.6; letter-spacing:0.2px;
+    display:flex; justify-content:center; padding:32px 16px 60px;
+  }
+  #app{ width:100%; max-width:760px; }
+  h1{ font-size:1.7rem; text-align:center; margin:4px 0 6px; }
+  .subtitle{ text-align:center; color:var(--text-dim); font-size:1rem; margin:0 0 8px; }
+  .subtitle2{ text-align:center; color:var(--text-dim); font-size:0.9rem; margin:0 0 34px; font-style:italic; }
+  .banner{ width:100%; border-radius:14px; margin-bottom:28px; display:block; border:2px solid var(--border); }
+  h2.part{
+    font-size:1.1rem; color:var(--accent); border-bottom:2px solid var(--border);
+    padding-bottom:6px; margin:38px 0 16px;
+  }
+  .grid{ display:flex; flex-direction:column; gap:14px; }
+  .card{
+    display:block; border:2px solid var(--border); border-radius:14px;
+    padding:18px 20px; background:var(--panel-bg); text-decoration:none; color:var(--text);
+  }
+  .card:hover{ border-color:var(--link); }
+  .card .title{ font-size:1.1rem; font-weight:700; color:var(--text); margin-bottom:4px; display:flex; align-items:center; gap:10px; }
+  .card .title .emoji{ font-size:1.3rem; }
+  .card .desc{ font-size:0.92rem; color:var(--text-dim); line-height:1.5; }
+  .card .tag{
+    display:inline-block; margin-top:8px; font-size:0.78rem; font-weight:700;
+    color:var(--link); background:#e8f1f4; padding:3px 10px; border-radius:12px;
+  }
+  footer{
+    margin-top:48px; text-align:center; color:var(--text-dim); font-size:0.85rem;
+    border-top:1px solid var(--border); padding-top:20px;
+  }
+</style>
+</head>
+<body>
+<div id="app">
+  <img class="banner" src="banner.png" alt="Ist Hörverstehen wir(KI)lich so schwer? Teaching Listening Comprehension in German, from Zero to B1, with AI">
+  <p class="subtitle2">The manual's interactive apps — tap a card to open the exercise. They also work offline once loaded.</p>
+
+  <h2 class="part">Part I — Level Zero (Chapter 1)</h2>
+  <div class="grid">
+    <a class="card" href="Zahlenpfad_Gioco_Numeri.html">
+      <div class="title"><span class="emoji">🔢</span> Der Zahlenpfad</div>
+      <div class="desc">A 4-level game on German numbers from 0 to 100, using the browser's speech synthesis. A level unlocks when you pass the previous one.</div>
+      <span class="tag">Chapter 1</span>
+    </a>
+  </div>
+
+  <h2 class="part">Part II — A1: the first building blocks (Chapter 4)</h2>
+  <div class="grid">
+    <a class="card" href="Z_und_er_Hoerspiel.html">
+      <div class="title"><span class="emoji">🔤</span> Z und -er Hörspiel</div>
+      <div class="desc">Three levels to train the ear on the <em>z</em> pronounced “ts” and on the suffix <em>-er</em>, with targeted phonetic distractors (Z/S, -er/-en).</div>
+      <span class="tag">Chapter 4</span>
+    </a>
+    <a class="card" href="Haus_Hoertraining_EchtAudio.html">
+      <div class="title"><span class="emoji">🏠</span> Haus & Wohnung — Hörtraining</div>
+      <div class="desc">4 levels built on real audio (not speech synthesis): global comprehension, details, true/false, a full simulation in the style of Fit in Deutsch 1.</div>
+      <span class="tag">Chapter 4</span>
+    </a>
+    <a class="card" href="Flashcard_Haus_Wohnung.html">
+      <div class="title"><span class="emoji">🗂️</span> Flashcard: Haus & Wohnung</div>
+      <div class="desc">43 essential words (nouns, adverbs, verbs, adjectives) on the theme of the home, each with the real audio of the original sentence.</div>
+      <span class="tag">Chapter 4</span>
+    </a>
+    <a class="card" href="Leons_Tag_Hoertraining.html">
+      <div class="title"><span class="emoji">⏰</span> Leons Tag — Hörtraining</div>
+      <div class="desc">Explanation of formal/informal time, review flashcards and 5 levels (90% threshold) on an authentic podcast about the daily routine.</div>
+      <span class="tag">Chapter 4</span>
+    </a>
+    <a class="card" href="Podcast_Schools_Germany_Italy.html">
+      <div class="title"><span class="emoji">🎙️</span> Podcast: Schule in Deutschland und Italien</div>
+      <div class="desc">A podcast of about 6 minutes for the Sound treasure hunt (Appendix B): a comparison between the German and the Italian school system.</div>
+      <span class="tag">Chapter 5</span>
+    </a>
+  </div>
+
+  <h2 class="part">Part III — A2: building comprehension (Chapters 6–7)</h2>
+  <div class="grid">
+    <a class="card" href="Cap6_Immagini_per_LIM.pdf">
+      <div class="title"><span class="emoji">🖼️</span> Images for the interactive whiteboard: Which image tells the sentence?</div>
+      <div class="desc">The 8 pairs of images from Chapter 6, ready to project. The A/B order is already shuffled; the answer key is in the manual. An 8-page PDF, one pair per page.</div>
+      <span class="tag">Chapter 6</span>
+    </a>
+    <a class="card" href="Plaene_Wochenende_Hoertraining.html">
+      <div class="title"><span class="emoji">💬</span> Pläne fürs Wochenende</div>
+      <div class="desc">4 levels on an authentic two-voice dialogue (Lukas and Mia): meaning of indirect answers, true/false, details, final simulation. Listening is mandatory before answering, 80% threshold, reference sentence shown for mistakes.</div>
+      <span class="tag">Chapter 7</span>
+    </a>
+    <a class="card" href="Plaene_Wochenende_code.html">
+      <div class="title"><span class="emoji">📋</span> Code of “Pläne fürs Wochenende”</div>
+      <div class="desc">The complete code of the app (HTML, CSS, JavaScript), to copy with one click and save as an .html file.</div>
+      <span class="tag">Chapter 7</span>
+    </a>
+  </div>
+
+  <h2 class="part">Part IV — B1: toward listening autonomy (Chapters 9–13)</h2>
+  <div class="grid">
+    <a class="card" href="[[GEM-HOERCOACH-LINK]]">
+      <div class="title"><span class="emoji">🧭</span> Hör-Coach B1 — Socratic tutor</div>
+      <div class="desc">A Gemini Gem that guides the student in preparing for the Goethe-Zertifikat B1 listening test with questions and hints, without giving the answer straight away.</div>
+      <span class="tag">Chapter 9</span>
+    </a>
+    <a class="card" href="Gem_HoerCoach_instructions.html">
+      <div class="title"><span class="emoji">📋</span> Instructions for the “Hör-Coach B1” Gem</div>
+      <div class="desc">The complete text of the instructions, to copy with one click, edit and paste into your own Gemini Gem.</div>
+      <span class="tag">Chapter 9</span>
+    </a>
+    <a class="card" href="[[GEM-INFERENZ-LINK]]">
+      <div class="title"><span class="emoji">🕵️</span> Inferenz-Tutor — tutor for YouTube videos</div>
+      <div class="desc">A Gemini Gem that guides the student in understanding what is not said explicitly in an authentic video, with questions and hints, without giving the answer straight away.</div>
+      <span class="tag">Chapter 12</span>
+    </a>
+    <a class="card" href="Gem_InferenzTutor_instructions.html">
+      <div class="title"><span class="emoji">🕵️</span> Instructions for the “Inferenz-Tutor” Gem</div>
+      <div class="desc">The complete text of the instructions for the tutor that guides the student in understanding what is not said explicitly in an authentic video: to copy with one click and paste into a Gemini Gem.</div>
+      <span class="tag">Chapter 12</span>
+    </a>
+    <a class="card" href="Hoeren_Teil2_Intensivtraining_B1.html">
+      <div class="title"><span class="emoji">🎯</span> Hören Teil 2 — Intensivtraining B1</div>
+      <div class="desc">Intensive training on part 2 of the B1 listening test: three texts, five questions each (11–15), a single listening.</div>
+      <span class="tag">Chapter 9</span>
+    </a>
+    <a class="card" href="../Soziale_Netzwerke_Testo3.mp3">
+      <div class="title"><span class="emoji">🎧</span> Audio: Soziale Netzwerke (Text 3)</div>
+      <div class="desc">The longest text of the Chapter 11 example (4 parts, about 40 seconds), read with an ElevenLabs synthetic voice. You listen without the written text.</div>
+      <span class="tag">Chapter 11</span>
+    </a>
+    <a class="card" href="Escape_Room_Bewerbungsgespraech_Mueller_B1.html">
+      <div class="title"><span class="emoji">🚪</span> Escape Room: das Vorstellungsgespräch</div>
+      <div class="desc">An escape room based on an authentic job interview (MOJO video, about 4 minutes): you get out of the room by answering the listening questions correctly.</div>
+      <span class="tag">Chapter 13</span>
+    </a>
+    <a class="card" href="escape_room_praktikum.html">
+      <div class="title"><span class="emoji">📨</span> Escape Room: Bewerbung in Deutschland</div>
+      <div class="desc">Three rooms, one per text, with four multiple-choice questions each. The door opens only with all the answers right; mistakes restart the audio.</div>
+      <span class="tag">Chapter 13</span>
+    </a>
+    <a class="card" href="Kalter_Krieg_Flipped_Classroom.html">
+      <div class="title"><span class="emoji">🧱</span> Der Kalte Krieg – drei Stimmen</div>
+      <div class="desc">A flipped-classroom path on the Cold War: three voices, B1 texts and a video, to prepare the listening at home and use it in class.</div>
+      <span class="tag">Chapter 13</span>
+    </a>
+  </div>
+
+  <footer>
+    Companion materials to the manual <em>Ist Hörverstehen wir(KI)lich so schwer? Teaching Listening Comprehension in German, from Zero to B1, with AI</em> — Beatrice Vallini.
+  </footer>
+</div>
+</body>
+</html>
